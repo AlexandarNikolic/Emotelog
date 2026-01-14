@@ -104,7 +104,7 @@ const translations = {
 
 const CalendarScreen = ({ moodData, onMoodUpdate, theme, language }) => {
     const navigate = useNavigate();
-    const [currentMonth, setCurrentMonth] = useState(new Date(2024, 9));
+    const [currentMonth, setCurrentMonth] = useState(new Date(2024, 12));
     const [isYearlyView, setIsYearlyView] = useState(false);
 
     const t = translations[language];
